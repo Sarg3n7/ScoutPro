@@ -1,0 +1,11 @@
+features:
+  - minutes
+  - goals
+  - assists
+  - xG
+  - key_passes
+  - pass_accuracy
+  - tackles
+  - interceptions
+  - progressive_passes
+  - progressive_carries

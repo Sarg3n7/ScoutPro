@@ -1,0 +1,77 @@
+football-recommender/
+├── config/                   
+│   ├── scraper_config.yaml
+│   ├── features_config.yaml
+│   ├── model_config.yaml       # ML model hyperparameters, pipelines
+│   └── weights.json
+│
+├── data/                     
+│   ├── raw/                  
+│   │   ├── players_raw.csv
+│   │   └── market_values_raw.csv
+│   ├── interim/                # Semi-processed, joined but not final
+│   │   └── merged_raw.csv
+│   └── processed/             
+│       ├── players_clean.csv
+│       └── features.csv
+│
+├── docs/                     
+│   ├── architecture.png
+│   ├── design_notes.md
+│   └── api_spec.md             # API contract for the backend/frontend
+│
+├── logs/                     
+│   ├── fbref_scraper.log
+│   └── transfermarkt_scraper.log
+│
+├── models/                     # Trained ML models, serialized artifacts
+│   ├── recommender_model.pkl
+│   └── scaler.pkl
+│
+├── notebooks/                 
+│   ├── 01_scraping_experiments.ipynb
+│   ├── 02_feature_engineering.ipynb
+│   ├── 03_modeling.ipynb
+│   └── 04_evaluation.ipynb
+│
+├── scrapers/                  
+│   ├── fbref_scraper.py
+│   ├── transfermarkt_scraper.py
+│   └── __init__.py
+│
+├── scripts/                  
+│   ├── download_datasets.py
+│   ├── preprocess_all.py
+│   └── train_model.py           # Training entrypoint (runs ML pipeline)
+│
+├── src/                      
+│   ├── __init__.py
+│   ├── etl.py                  # Data cleaning, merging, preprocessing
+│   ├── features.py             # Feature engineering
+│   ├── scorer.py               # Recommendation scoring logic
+│   ├── recommender.py          # ML pipeline wrapper (fit, predict, recommend)
+│   ├── evaluation.py           # Model evaluation metrics (MAP@k, NDCG, etc.)
+│   ├── app.py                  # Flask/FastAPI backend
+│   └── utils.py                # Helpers (logging, configs, etc.)
+│
+├── tests/                    
+│   ├── test_scrapers.py
+│   ├── test_features.py
+│   ├── test_scorer.py
+│   ├── test_recommender.py
+│   ├── test_api.py
+│   └── test_end_to_end.py       # End-to-end test (data → model → API)
+│
+├── web/                      
+│   ├── public/                
+│   ├── src/                   
+│   │   ├── components/        
+│   │   ├── pages/             
+│   │   ├── hooks/              # React custom hooks (API fetchers)
+│   │   └── App.js             
+│   └── package.json
+│
+├── Dockerfile                
+├── requirements.txt          
+├── README.md                 
+└── .gitignore                

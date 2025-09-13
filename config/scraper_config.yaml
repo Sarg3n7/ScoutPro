@@ -1,0 +1,11 @@
+user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36"
+rate_limit_seconds: 2
+output_raw_dir: "data/raw"
+fbref:
+  squads:
+    - "https://fbref.com/en/squads/12345/2024-2025/players"  # example
+transfermarkt:
+  base_url: "https://www.transfermarkt.com"
+  rate_limit_seconds: 2
+
+
